@@ -1,0 +1,10 @@
+services:
+  leadsite:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./dados:/data      # o banco de dados fica na pasta "dados"
+    restart: unless-stopped

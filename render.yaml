@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: k2k-leadsite
+    runtime: python
+    plan: starter            # disco persistente exige plano pago
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    disk:
+      name: dados
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: JWT_SECRET
+        generateValue: true
+      - key: WEBHOOK_SECRET
+        generateValue: true
+      - key: ROOT_DOMAIN
+        value: k2kleadsite.com.br
+      - key: BASE_URL
+        value: https://k2kleadsite.com.br
+      - key: DB_PATH
+        value: /data/data.db
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: MP_ACCESS_TOKEN
+        sync: false

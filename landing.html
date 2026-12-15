@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>K2K LEADSITE — Venda sites prontos para comércios da sua cidade</title>
+<meta name="description" content="Escolha cidade e nicho, receba comércios sem site com telefone, gere o site em segundos e mande a proposta pronta no WhatsApp.">
+<meta name="claude:search" content="Página de vendas do K2K LEADSITE, sistema para quem quer vender sites prontos a comércios locais. Tem uma demonstração em que o visitante escolhe cidade e nicho, vê leads de exemplo, o site gerado e a mensagem de WhatsApp. Mostra planos com Pix, cartão de crédito e débito, comparação e perguntas frequentes. Visual claro com azul e amarelo. Parecido com SitesLead.">
+<meta property="og:title" content="K2K LEADSITE — venda sites prontos para comércios da sua cidade">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f5f1;--ink:#14173a;--mute:#5b5f7d;--line:#dcdbd3;--card:#fff;--blue:#2a4bff;--sun:#ffc83d;--ok:#12a150;color-scheme:light;
+--pad-t:env(safe-area-inset-top,0px);--pad-b:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1226;--ink:#f1f1f8;--mute:#a4a8c6;--line:#2a2e52;--card:#181c3a;--blue:#7d93ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1226;--ink:#f1f1f8;--mute:#a4a8c6;--line:#2a2e52;--card:#181c3a;--blue:#7d93ff;color-scheme:dark}
+*{box-sizing:border-box}
+:root{padding-top:var(--pad-t);padding-bottom:var(--pad-b)}
+html{scroll-padding-top:var(--pad-t);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.05;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font:800 22px "Bricolage Grotesque",sans-serif;text-decoration:none}
+.logo i{font-style:normal;background:var(--sun);color:#14173a;padding:0 7px;border-radius:6px;margin-left:2px}
+.btn{display:inline-block;border:0;border-radius:10px;padding:13px 22px;font:700 16px "DM Sans",sans-serif;background:var(--blue);color:#fff;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.hero{padding:34px 0 56px}
+.hero h1{font-size:clamp(38px,7vw,72px);max-width:13ch}
+.hero p.lead{font-size:19px;color:var(--mute);max-width:52ch;margin:18px 0 0}
+.demo{margin-top:34px;background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:20px;box-shadow:8px 8px 0 var(--ink)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.controls label{display:flex;flex-direction:column;font-size:13px;color:var(--mute);gap:4px;flex:1 1 150px}
+select,input{font:500 16px "DM Sans",sans-serif;padding:11px;border-radius:9px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.out{display:grid;grid-template-columns:1fr;gap:16px;margin-top:18px}
+@media(min-width:820px){.out{grid-template-columns:1fr 1.2fr 1fr}}
+.panel{border:1.5px solid var(--line);border-radius:12px;padding:14px;min-width:0}
+.panel h3{font-size:17px;margin-bottom:10px}
+.leads{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.leads button{width:100%;text-align:left;background:var(--bg);border:1.5px solid var(--line);border-radius:9px;padding:9px 11px;font:inherit;color:inherit;cursor:pointer}
+.leads button[aria-pressed=true]{border-color:var(--blue);box-shadow:inset 3px 0 0 var(--blue)}
+.leads small{display:block;color:var(--mute)}
+.site{border-radius:10px;overflow:hidden;border:1px solid var(--line);font-size:14px}
+.site .top{padding:22px 16px;background:var(--s1);color:var(--s2)}
+.site .top b{display:block;font:800 24px "Bricolage Grotesque",sans-serif;line-height:1.1}
+.site .body{padding:12px 16px;background:#fff;color:#222}
+.site .body span{display:inline-block;background:var(--s1);color:var(--s2);padding:6px 12px;border-radius:var(--r);font-weight:700;margin-top:8px}
+.tpl{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+.tpl button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:5px 12px;cursor:pointer;font:inherit;font-size:14px}
+.tpl button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+textarea{width:100%;min-height:150px;font:15px/1.45 "DM Sans",sans-serif;border:1.5px solid var(--line);border-radius:9px;padding:10px;background:var(--bg);color:var(--ink);resize:vertical}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.row .btn{padding:10px 14px;font-size:15px}
+.wa{background:var(--ok)}
+.note{font-size:13px;color:var(--mute);margin:14px 0 0}
+section{padding:58px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(28px,4.5vw,44px);max-width:20ch}
+.steps{display:grid;gap:18px;margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.steps li{list-style:none;counter-increment:s;padding-top:14px;border-top:3px solid var(--ink)}
+.steps li::before{content:counter(s);font:800 14px "Bricolage Grotesque";background:var(--sun);color:#14173a;border-radius:50%;width:26px;height:26px;display:inline-grid;place-items:center;margin-bottom:8px}
+.steps b{display:block;font:700 19px "Bricolage Grotesque"}
+.steps p{margin:6px 0 0;color:var(--mute)}
+.cmp{width:100%;border-collapse:collapse;margin-top:26px;font-size:16px}
+.cmp th,.cmp td{padding:11px 8px;border-bottom:1px solid var(--line);text-align:left}
+.cmp td+td,.cmp th+th{text-align:center}
+.cmp .tbl{overflow-x:auto}
+.plans{display:grid;gap:18px;margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.plan{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.plan.hot{border-color:var(--ink);box-shadow:8px 8px 0 var(--sun)}
+.plan .price{font:800 44px "Bricolage Grotesque";margin:8px 0}
+.plan .price small{font:500 16px "DM Sans";color:var(--mute)}
+.plan ul{padding-left:20px;margin:10px 0 20px;flex:1}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--mute);margin:8px 0 0}
+footer{padding:30px 0 44px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.nav{display:flex;gap:20px;align-items:center}.nav a.l{text-decoration:none;font-weight:500}.nav .btn{padding:9px 18px}
+@media(max-width:760px){.nav a.l{display:none}}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0}
+.chips li{border:1.5px solid var(--ink);border-radius:99px;padding:5px 13px;font-size:14px;font-weight:500}
+.split{display:grid;gap:18px;margin-top:26px}@media(min-width:760px){.split{grid-template-columns:1.4fr 1fr}}
+.box{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:22px}.box.you{border-color:var(--ink);box-shadow:8px 8px 0 var(--sun)}
+.box h3{font-size:22px;margin-bottom:10px}.box ol{margin:0;padding-left:22px}.box li{margin:7px 0}
+.gal{display:grid;gap:16px;margin-top:26px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.m{border-radius:14px;padding:26px 18px 16px;background:var(--c);color:#fff;display:flex;flex-direction:column;gap:2px;min-height:170px;justify-content:flex-end}
+.m b{font:800 24px "Bricolage Grotesque",sans-serif;line-height:1.1}.m span{opacity:.9}.m i{font-style:normal;font-size:12px;opacity:.8;margin-top:12px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="logo" href="#">K2K <i>LEADSITE</i></a><nav class="nav"><a class="l" href="#como">Como funciona</a><a class="l" href="#modelos">Modelos</a><a class="l" href="#planos">Planos</a><a class="l" href="#duvidas">Dúvidas</a><a class="btn alt" href="https://painel.k2kleadsite.com.br/">Entrar</a></nav></header>
+
+<main>
+<div class="hero">
+<h1>Ache o comércio, gere o site, mande no WhatsApp.</h1>
+<p class="lead">Teste agora: escolha cidade e nicho, veja o lead aparecer, o site ficar pronto e a mensagem de abordagem sair preenchida.</p>
+<ul class="chips"><li>128 nichos</li><li>Só comércios sem site</li><li>Endereço próprio por cliente</li><li>Pix, crédito e débito</li></ul>
+
+<div class="demo" id="demo">
+<div class="controls">
+<label>Cidade<input id="city" value="Uberaba - MG" autocomplete="off"></label>
+<label>Nicho<select id="niche"></select></label>
+<button class="btn" id="go" type="button">Buscar leads</button>
+</div>
+<div class="out">
+<div class="panel"><h3>1. Leads encontrados</h3><ul class="leads" id="leads" aria-live="polite"></ul></div>
+<div class="panel"><h3>2. Site gerado</h3>
+<div class="tpl" id="tpl"></div>
+<div class="site" id="site"></div></div>
+<div class="panel"><h3>3. Mensagem de abordagem</h3>
+<textarea id="msg" aria-label="Mensagem de WhatsApp"></textarea>
+<div class="row"><button class="btn alt" id="alt" type="button">Outra mensagem</button><button class="btn alt" id="copy" type="button">Copiar</button><a class="btn wa" id="wa" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div>
+</div>
+<p class="note">Os leads desta demonstração são exemplos fictícios. Na versão conectada ao Google Places, nome, endereço, telefone e fotos vêm do próprio comércio.</p>
+</div>
+</div>
+
+<section id="como">
+<h2>Do lead ao pagamento em quatro passos</h2>
+<ol class="steps" style="padding:0">
+<li><b>Busque leads</b><p>Cidade e nicho. Cada lead traz endereço, telefone e WhatsApp.</p></li>
+<li><b>Gere o site</b><p>Escolha um modelo. O site sai com o nome e os dados do negócio.</p></li>
+<li><b>Envie a proposta</b><p>A mensagem já vai preenchida com o nome do dono e o link de demonstração.</p></li>
+<li><b>Libere ao fechar</b><p>O site fica travado em modo demonstração até o cliente pagar.</p></li>
+</ol>
+</section>
+
+<section>
+<h2>O sistema faz o trabalho pesado. Você faz a parte boa.</h2>
+<div class="split">
+<div class="box"><h3>O sistema faz</h3><ol>
+<li>Busca os comércios no Google, na cidade e no nicho que você escolher</li>
+<li>Mostra só quem tem telefone e ainda não tem site</li>
+<li>Traz nome, endereço e telefone</li>
+<li>Monta o site com esses dados, em 3 modelos</li>
+<li>Cria o endereço próprio do site</li>
+<li>Deixa o site travado em demonstração até o cliente pagar</li>
+<li>Escreve a mensagem certa para o nicho, com 3 abordagens</li>
+<li>Organiza o funil: novo, contatado, respondeu, fechado</li></ol></div>
+<div class="box you"><h3>Você faz</h3><ol>
+<li><b>Toca em "Chamar no WhatsApp".</b> A mensagem já vai pronta.</li>
+<li><b>Conversa com o dono e fecha.</b> Ao receber, libera o site com um clique.</li></ol></div>
+</div></section>
+
+<section id="modelos">
+<h2>Um modelo para cada tipo de negócio</h2>
+<div class="gal">
+<div class="m" style="--c:#ff5a36"><b>Brasa Burger</b><span>Hamburguerias</span><i>brasa-burger.k2kleadsite.com.br</i></div>
+<div class="m" style="--c:#2a4bff"><b>Sorriso Leve</b><span>Dentistas</span><i>sorriso-leve.k2kleadsite.com.br</i></div>
+<div class="m" style="--c:#1d3b2f"><b>Ponte Idiomas</b><span>Escolas de idiomas</span><i>ponte-idiomas.k2kleadsite.com.br</i></div>
+<div class="m" style="--c:#14173a"><b>Força Total</b><span>Escolas de esportes</span><i>forca-total.k2kleadsite.com.br</i></div>
+<div class="m" style="--c:#7a3cff"><b>Raiz Imóveis</b><span>Imobiliárias</span><i>raiz-imoveis.k2kleadsite.com.br</i></div>
+<div class="m" style="--c:#0f8a7a"><b>Olhar Fotografia</b><span>Fotógrafos</span><i>olhar-fotografia.k2kleadsite.com.br</i></div>
+</div>
+<p class="note">Nomes fictícios, só para mostrar como cada negócio aparece. Experimente no topo da página: o site muda na hora, com os dados do lead e os 3 modelos.</p>
+</section>
+
+<section>
+<h2>Por que K2K LEADSITE e não só um criador de sites</h2>
+<div class="tbl" style="overflow-x:auto"><table class="cmp">
+<tr><th>Recurso</th><th>K2K LEADSITE</th><th>Só criador de sites</th></tr>
+<tr><td>Acha o cliente para você</td><td>Sim</td><td>Não</td></tr>
+<tr><td>Mostra só comércios sem site</td><td>Sim</td><td>Não</td></tr>
+<tr><td>Mensagem pronta por nicho</td><td>Sim</td><td>Não</td></tr>
+<tr><td>Endereço próprio por cliente</td><td>Sim</td><td>Depende</td></tr>
+<tr><td>Site travado até o pagamento</td><td>Sim</td><td>Não</td></tr>
+<tr><td>Funil de vendas</td><td>Sim</td><td>Não</td></tr>
+</table></div>
+</section>
+
+<section id="planos">
+<h2>Escolha seu plano</h2>
+<div class="plans">
+<div class="plan"><h3>Teste grátis</h3><div class="price">R$ 0</div>
+<ul><li>1 busca completa</li><li>10 minutos de acesso</li><li>Até 3 sites de demonstração</li><li>Liberação automática ao pagar</li></ul>
+<a class="btn alt" data-plan="teste" href="#">Começar grátis</a></div>
+<div class="plan"><h3>Starter</h3><div class="price">R$ 97<small>/30 dias</small></div>
+<ul><li>10 buscas por dia</li><li>10 sites por dia</li><li>Mensagens por nicho</li><li>Funil de vendas</li></ul>
+<a class="btn alt" data-plan="starter" href="#">Assinar Starter</a></div>
+<div class="plan hot"><h3>Pro</h3><div class="price">R$ 599,99<small>/30 dias</small></div>
+<ul><li>Buscas e sites ilimitados</li><li>Mensagens por nicho</li><li>Funil de vendas</li><li>Endereço próprio por site</li></ul>
+<a class="btn" data-plan="pro" href="#">Assinar Pro</a></div>
+</div>
+<p class="note">Pague com Pix, cartão de crédito ou débito. Cada pagamento libera 30 dias de acesso, e você renova pelo painel quando quiser continuar.</p>
+</section>
+
+<section id="duvidas">
+<h2>Perguntas frequentes</h2>
+<details><summary>Quais formas de pagamento?</summary><p>Pix, cartão de crédito e cartão de débito, em uma página de pagamento segura do Mercado Pago. Você cria sua conta no painel e o plano é liberado assim que o pagamento é aprovado.</p></details>
+<details><summary>Preciso saber programar?</summary><p>Não. Você escolhe o modelo e o site é preenchido sozinho.</p></details>
+<details><summary>Posso publicar ou só baixar?</summary><p>As duas coisas: publicar com endereço próprio ou baixar o HTML para entregar ao dono.</p></details>
+<details><summary>De onde vêm os dados dos leads?</summary><p>Da ficha pública do comércio no Google: nome, endereço e telefone. O sistema só mostra quem ainda não tem site cadastrado na ficha.</p></details>
+<details><summary>Posso vender para qualquer cidade?</summary><p>Sim. Você digita a cidade e o nicho e vende de onde estiver, pelo WhatsApp.</p></details>
+<details><summary>O site fica no ar?</summary><p>Cada site tem endereço próprio, no formato nome-do-negócio.k2kleadsite.com.br, e fica travado em demonstração até você liberar para o cliente.</p></details>
+<details><summary>O que acontece quando o teste ou o plano termina?</summary><p>O acesso fecha até o pagamento. Seus leads e sites continuam salvos, e tudo volta sozinho assim que o pagamento é confirmado, por Pix, crédito ou débito.</p></details>
+</section>
+<section style="text-align:center"><h2 style="margin:0 auto">Comece pelo teste grátis</h2><p style="color:var(--mute)">Crie a conta e faça sua primeira busca. São 10 minutos de teste, sem cartão.</p><a class="btn" data-plan="teste" href="#">Criar minha conta</a></section>
+</main>
+<footer>© 2026 K2K LEADSITE. Todos os direitos reservados.</footer>
+</div>
+
+<script>
+var N={"Pizzarias":["Pizzaria Forno de Ouro","Pizza do Bairro","Cantina Napolitana"],"Barbearias":["Barbearia Navalha Fina","Barba & Estilo","Corte Real"],"Dentistas":["Odonto Sorriso","Clínica Dente Forte","Oral Center"],"Escolas de esportes":["Academia Força Total","Corpo em Ação","Fit Prime"],"Salões de beleza":["Espaço Bela Forma","Studio Glow","Salão Charme"],"Oficinas mecânicas":["Auto Center Rápido","Mecânica do Zé","Oficina Torque"],"Veterinários":["Pet Amigo","Mundo Animal","Bicho Chique"],"Advogados":["Silva & Prado Advogados","Escritório Lex","Mendes Advocacia"]};
+var TP=[{n:"Moderno",s1:"#2a4bff",s2:"#fff",r:"8px"},{n:"Clássico",s1:"#1d3b2f",s2:"#f5e9c8",r:"2px"},{n:"Vibrante",s1:"#ff5a36",s2:"#fff",r:"99px"}];
+var ST=["Av. Principal","Rua das Flores","Rua XV de Novembro","Av. Brasil","Rua Santos Dumont"];
+var $=function(i){return document.getElementById(i)};
+var CATS=[["seguranca", "seguranca|avcb|hidrante|extintor|sinalizacao|hidrostatic|camera|alarme|portoes|interfone"], ["educacao", "escola|curso|professor|autoescola"], ["homecare", "home ?care"], ["saude", "clinica|dentist|fisio|medic|psicolog|veterin"], ["juridico", "advogad|contabil|despachant"], ["eventos", "banda|bartender|cerimonial|decorador|\\bdjs?\\b|recreacao|festa|fotograf|garcon|filmagem|brinquedo"], ["alimentacao", "\\bbares?\\b|buffet|churrasq|confeit|cozinh|hambur|chef|pizza|restaur"], ["auto", "auto|borrach|guincho|vistoria|pelicula|lava-rapido|pneu|funilaria|martelinho|mecanic"], ["construcao", "arquitet|azulej|construtor|eletricist|solar|impermeab|poco|encanad|engenheir|gesseir|\\bgas\\b|marcenar|marmorar|pedreir|pintor|serralher|telhad|vidracar"], ["tech", "marketing|sites|designer|certificacao|recuperacao de dados|cabeamento|suporte de ti|video|aplicativos"], ["comercio", "assistencia|e-commerce|persiana|cortina|ar-condicionado"]];var SC={"saude": ["Olá! Vi o {n} no Google e preparei uma página de demonstração, com endereço, telefone e agendamento pelo WhatsApp: {url}\nPosso explicar como funciona?", "Oi, tudo bem? Muita gente em {c} pesquisa o profissional antes de marcar consulta. Fiz um site de exemplo para o {n}: {url}\nSe gostar, coloco no ar com o endereço de vocês.", "Bom dia! Montei, sem compromisso, um site para o {n} com agendamento direto no WhatsApp: {url}\nTem 2 minutos para dar uma olhada?"], "homecare": ["Olá! Vi o {n} no Google e preparei uma página de demonstração para as famílias entrarem em contato, com serviços e WhatsApp: {url}\nPosso explicar?", "Oi, tudo bem? Quem procura cuidado em casa para um familiar em {c} costuma pesquisar bastante antes de decidir. Fiz um site de exemplo para o {n}: {url}\nSe gostar, coloco no ar com a identidade de vocês.", "Bom dia! Montei, sem compromisso, um site para o {n} receber pedidos de orçamento e de atendimento pelo WhatsApp: {url}\nTem 2 minutos para ver?"], "juridico": ["Olá! Vi o {n} no Google e notei que ainda não há um site. Fiz uma demonstração com áreas de atuação e contato direto: {url}\nPosso explicar?", "Bom dia! Quem procura esse serviço em {c} costuma pesquisar antes de ligar. Montei um site de exemplo para o {n}: {url}\nSe fizer sentido, ajusto com a identidade de vocês.", "Oi! Preparei um site simples e sério para o {n}, sem compromisso: {url}\nTem um minuto para ver?"], "alimentacao": ["Oi! Vi o {n} no Google e montei uma página de demonstração com endereço, telefone e botão de pedido no WhatsApp: {url}\nQuer dar uma olhada?", "Olá! Quem procura onde comer em {c} costuma olhar o Google antes. Fiz um site de exemplo para o {n}: {url}\nSe gostar, coloco no ar com o seu endereço.", "Boa tarde! Criei um site para o {n}, sem compromisso, para os clientes chamarem direto no WhatsApp: {url}\nPosso te explicar rapidinho?"], "auto": ["Olá! Vi o {n} no Google e preparei um site de demonstração com endereço, telefone e orçamento pelo WhatsApp: {url}\nPosso explicar como funciona?", "Oi, tudo bem? Quem precisa desse serviço em {c} normalmente pesquisa no celular. Fiz um site de exemplo para o {n}: {url}\nSe gostar, coloco no ar.", "Bom dia! Montei sem compromisso um site para o {n} receber pedidos de orçamento pelo WhatsApp: {url}\nTem 2 minutos para ver?"], "construcao": ["Olá! Vi o {n} no Google e fiz um site de demonstração com seus serviços e contato direto no WhatsApp: {url}\nPosso explicar?", "Oi! Quem contrata esse serviço em {c} geralmente pede indicação ou pesquisa online. Preparei um site de exemplo para o {n}: {url}\nSe gostar, ajusto com seus trabalhos.", "Bom dia! Montei, sem compromisso, um site para o {n} receber orçamentos pelo WhatsApp: {url}\nQuer dar uma olhada?"], "servicos": ["Olá! Vi o {n} no Google e notei que ainda não tem um site. Montei uma demonstração, sem compromisso: {url}\nPosso explicar como funciona?", "Oi, tudo bem? Fiz um site de exemplo para o {n}. Dá uma olhada: {url}\nSe gostar, deixo no ar com o endereço de vocês.", "Bom dia! Preparei um site para o {n} aparecer melhor em {c}: {url}\nTem 2 minutos para ver?"], "comercio": ["Olá! Vi o {n} no Google e preparei um site de demonstração com serviços, endereço e pedido de orçamento pelo WhatsApp: {url}\nPosso explicar?", "Oi! Quem precisa de conserto ou compra em {c} pesquisa no celular antes de sair de casa. Fiz um site de exemplo para o {n}: {url}\nSe gostar, coloco no ar.", "Boa tarde! Montei sem compromisso um site para o {n} receber contatos pelo WhatsApp: {url}\nQuer ver?"], "eventos": ["Olá! Vi o {n} no Google e fiz um site de demonstração com portfólio e contato direto para orçamentos: {url}\nPosso explicar?", "Oi! Quem organiza uma festa em {c} costuma comparar fornecedores online. Preparei um site de exemplo para o {n}: {url}\nSe gostar, ajusto com suas fotos.", "Bom dia! Montei sem compromisso um site para o {n} receber pedidos de orçamento pelo WhatsApp: {url}\nTem 2 minutos?"], "educacao": ["Olá! Vi o {n} no Google e preparei um site de demonstração com cursos, horários e matrícula pelo WhatsApp: {url}\nPosso explicar?", "Oi! Pais e alunos de {c} pesquisam antes de escolher onde estudar. Fiz um site de exemplo para o {n}: {url}\nSe gostar, coloco no ar.", "Bom dia! Montei sem compromisso um site para o {n} receber interessados pelo WhatsApp: {url}\nQuer dar uma olhada?"], "tech": ["Olá! Vi o {n} no Google e montei uma demonstração de site com serviços e contato comercial: {url}\nPosso explicar como funciona o modelo?", "Oi! Sei que vocês já entendem do assunto, então fui direto: preparei um site de exemplo para o {n}: {url}\nAlguma chance de conversarmos sobre parceria?", "Bom dia! Criei sem compromisso uma página para o {n}: {url}\nTem 2 minutos para ver?"], "seguranca": ["Olá! Vi o {n} no Google e preparei um site de demonstração com serviços, certificações e pedido de orçamento: {url}\nPosso explicar?", "Oi! Empresas de {c} que precisam desse serviço costumam pesquisar antes de contratar. Fiz um site de exemplo para o {n}: {url}\nSe gostar, coloco no ar.", "Bom dia! Montei sem compromisso um site para o {n} receber orçamentos pelo WhatsApp: {url}\nQuer ver?"]};var vi=0;
+function cat(n){var t=n.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");for(var i=0;i<CATS.length;i++)if(new RegExp(CATS[i][1]).test(t))return CATS[i][0];return"servicos"}
+var leads=[],cur=0,tp=0;
+var SEG={"Saúde": ["Clínicas médicas","Home care", "Dentistas", "Fisioterapeutas", "Médicos", "Psicólogos", "Veterinários"], "Jurídico e contábil": ["Advogados", "Contabilidades", "Despachantes"], "Alimentação": ["Bares", "Buffets", "Churrasqueiros", "Confeitarias", "Cozinheiras", "Hamburguerias", "Personal chefs", "Pizzarias", "Restaurantes"], "Automotivo": ["Auto peças", "Autoelétricas", "Borracharias", "Empresas de vidros automotivos", "Empresas de vistoria cautelar", "Guinchos", "Instaladores de películas automotivas", "Instaladores de som automotivo", "Lava-rápidos", "Lojas de pneus", "Oficinas de funilaria e pintura", "Oficinas de martelinho de ouro", "Oficinas mecânicas"], "Construção e engenharia": ["Arquitetos", "Azulejistas", "Construtoras", "Eletricistas", "Empresas de energia solar", "Empresas de impermeabilização", "Empresas de poços artesianos", "Encanadores", "Engenheiros", "Gesseiros", "Instaladores de gás", "Marcenarias", "Marmorarias", "Pedreiros", "Pintores", "Serralherias", "Telhadistas e instaladores de calhas", "Vidraçarias"], "Serviços": ["Babás", "Chaveiros", "Consultorias empresariais", "Corretores de imóveis", "Cuidadores de idosos", "Dedetizadoras", "Desentupidoras", "Diaristas", "Empresas de fretes", "Empresas de limpeza", "Empresas de limpeza de caixas d'água", "Empresas de limpeza de estofados", "Empresas de limpeza de vidros e fachadas", "Empresas de limpeza pós-obra", "Empresas de manutenção industrial", "Empresas de mudanças", "Igrejas", "Imobiliárias", "Jardineiros", "Lavanderias", "Locação de caçambas", "Montadores de móveis", "Motoboys", "Passadeiras", "Personal organizers", "Piscineiros", "Profissionais de pequenos reparos", "Transportadoras"], "Comércio e assistência técnica": ["E-commerce", "Persianas e cortinas", "Assistências de eletrônicos", "Assistências de televisores", "Assistências de videogames", "Assistências técnicas de celulares", "Assistências técnicas de computadores", "Assistências técnicas de eletrodomésticos", "Assistências técnicas de impressoras", "Empresas de ar-condicionado"], "Eventos": ["Bandas e músicos", "Bartenders", "Cerimonialistas", "Decoradores de eventos", "DJs", "Empresas de recreação infantil", "Espaços para festas", "Fotógrafos", "Garçons", "Locadoras de brinquedos para festas", "Produtoras de filmagem"], "Educação": ["Autoescolas", "Cursos preparatórios para concursos", "Escolas de dança", "Escolas de esportes", "Escolas de idiomas", "Escolas de informática", "Escolas de música", "Escolas de natação", "Professores de reforço escolar", "Professores particulares"], "Tecnologia e comunicação": ["Agências de marketing digital", "Agências de sites e aplicativos", "Designers gráficos", "Empresas de certificação digital", "Empresas de recuperação de dados", "Empresas de redes e cabeamento", "Empresas de suporte de TI", "Produtoras de vídeo e edição"], "Turismo e transporte": ["Guias turísticos", "Motoristas e serviços de transfer"], "Segurança": ["Consultorias de segurança do trabalho", "Empresas de AVCB e CLCB", "Empresas de hidrantes e sprinklers", "Empresas de recarga de extintores", "Empresas de sinalização de emergência", "Empresas de testes hidrostáticos", "Instaladoras de câmeras e alarmes", "Instaladores de extintores", "Instaladores de portões e interfones"]};var sel=$("niche");Object.keys(SEG).forEach(function(g){var og=document.createElement("optgroup");og.label=g;SEG[g].forEach(function(k){var o=document.createElement("option");o.textContent=k;og.appendChild(o)});sel.appendChild(og)});
+function rnd(n){return Math.floor(Math.random()*n)}
+function esc(t){var d=document.createElement("div");d.textContent=t;return d.innerHTML}
+function search(){
+ var niche=sel.value,city=$("city").value.trim()||"sua cidade";
+ leads=(N[niche]||["Central","do Bairro","Express","Premium"].map(function(x){return niche+" "+x})).map(function(nm){var tel="349"+(8000+rnd(1999))+(1000+rnd(8999));
+  return{name:nm,niche:niche,city:city,addr:ST[rnd(5)]+", "+(10+rnd(900)),tel:tel,fmt:"("+tel.slice(0,2)+") "+tel.slice(2,7)+"-"+tel.slice(7)}});
+ cur=0;draw();
+}
+function draw(){
+ var ul=$("leads");ul.innerHTML="";
+ leads.forEach(function(l,i){var li=document.createElement("li"),b=document.createElement("button");
+  b.type="button";b.setAttribute("aria-pressed",i===cur);
+  b.innerHTML="<b>"+esc(l.name)+"</b><small>"+esc(l.addr)+" · "+l.fmt+"</small>";
+  b.onclick=function(){cur=i;draw()};li.appendChild(b);ul.appendChild(li)});
+ var l=leads[cur],t=TP[tp],s=$("site");
+ s.style.cssText="--s1:"+t.s1+";--s2:"+t.s2+";--r:"+t.r;
+ s.innerHTML='<div class="top"><b>'+esc(l.name)+'</b>'+esc(l.niche)+' em '+esc(l.city)+'</div><div class="body">'+esc(l.addr)+'<br>Tel. '+l.fmt+'<br><span>Fale no WhatsApp</span></div>';
+ var slug=l.name.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-");var m=SC[cat(l.niche)][vi%3].replace("{n}",l.name).replace("{c}",l.city).replace("{url}","https://"+slug+".k2kleadsite.com.br");
+ $("msg").value=m;
+ $("wa").href="https://wa.me/55"+l.tel+"?text="+encodeURIComponent(m);
+}
+var tw=$("tpl");TP.forEach(function(t,i){var b=document.createElement("button");b.type="button";b.textContent=t.n;b.setAttribute("aria-pressed",i===0);
+ b.onclick=function(){tp=i;[].forEach.call(tw.children,function(c,j){c.setAttribute("aria-pressed",j===i)});draw()};tw.appendChild(b)});
+$("go").onclick=function(){vi=0;search()};$("alt").onclick=function(){vi++;draw()};
+$("copy").onclick=function(){var b=this;try{navigator.clipboard.writeText($("msg").value).then(function(){b.textContent="Copiado"})}catch(e){$("msg").select()}};
+[].forEach.call(document.querySelectorAll("[data-plan]"),function(a){
+ a.href="https://painel.k2kleadsite.com.br/?plano="+a.dataset.plan.toLowerCase()});
+search();
+</script>
+</body>
+</html>
